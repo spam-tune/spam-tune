@@ -21,7 +21,7 @@
 |------------------------------|
 
 
-|  [☎](https://voxxi.atabook.org/)  <span>${\textsf{\color{#df9864}𝐚𝐭𝐚 }}$</span>⠀⠀[★](https://electricdeerr.straw.page/)  <span>${\textsf{\color{#df9864}𝐬𝐭𝐫𝐚𝐰𝐩𝐚𝐠𝐞}}$</span>
+|  [☎](https://voxxi.atabook.org/)  <span>${\textsf{\color{#df9864}𝐚𝐭𝐚 }}$</span>⠀⠀[★](https://electricdeerr.straw.page/)  <span>${\textsf{\color{#df9864}𝐬𝐭𝐫𝐚𝐰}}$</span> ⠀[⮹](https://colormytree.me/2026/01M8S9YXCHG4JDQW8CWQNW2WQE)  <span>${\textsf{\color{#df9864}𝐭𝐫𝐞𝐞 }}$</span>⠀
 |------------------------------|
 
 
