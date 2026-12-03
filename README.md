@@ -23,8 +23,13 @@
 
 |  [☎](https://voxxi.atabook.org/)  <span>${\textsf{\color{#FF9B61}𝐚𝐭𝐚 }}$</span> [★](https://electricdeerr.straw.page/)  <span>${\textsf{\color{#FF9B61}𝐬𝐭𝐫𝐚𝐰}}$</span> [♬](https://guns.lol/spamtune)  <span>${\textsf{\color{#FF9B61}𝐠𝐮𝐧𝐬 }}$</span>⠀
 |------------------------------|
+<br>
 
-[color myyy treeee!!](https://colormytree.me/2026/01M8S9YXCHG4JDQW8CWQNW2WQE)
+
+
+‎</div>
+<div align="right">
+[𝐜𝐨𝐥𝐨𝐫 𝐦𝐲 𝐭𝐫𝐞𝐞 !! >_<](https://colormytree.me/2026/01M8S9YXCHG4JDQW8CWQNW2WQE)
 
 
 
