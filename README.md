@@ -58,7 +58,7 @@
 
 <div align="center">
 <details>
-  <summary>$$\color{#E64734FF}\text{𝐡𝐚𝐢/ 𝐫𝐞𝐚𝐝/ 𝐭𝐡𝐢𝐬/ 𝐛𝐟𝐨𝐫𝐞/ 𝐢𝐧𝐭~~/ !!}$$</summary>
+  <summary>$$\color{#E64734FF}\text{𝐡𝐚𝐢\ 𝐫𝐞𝐚𝐝\ 𝐭𝐡𝐢𝐬\ 𝐛𝐟𝐨𝐫𝐞\ 𝐢𝐧𝐭~~\ !!}$$</summary>
   <br>
   
   <div align="center">
