@@ -1,7 +1,7 @@
 
 
     
-<img src="https://cdn.imgchest.com/files/cc6fc80cb126.png" align="center" width="1000px" height="450">
+<img src="https://cdn.imgchest.com/files/02f3232d652a.png" align="center" width="1000px" height="450">
 <br>
 
 
@@ -12,7 +12,7 @@
 <br>
 
 <div align="left">
- <img src="https://cdn.imgchest.com/files/ee8a2ba19509.png" align="left" width="580px" height="589">
+ <img src="https://cdn.imgchest.com/files/abe805ce40dd.png" align="left" width="580px" height="589">
 <br>
 
 
@@ -84,4 +84,4 @@
 ${{\color{#df9864} never \space redoing \space my \space links \space :/}}$ 
 <br>
 
-<img src="https://cdn.imgchest.com/files/5bde47f6fc0d.png" align="center" width="1000px" height="450">
+<img src="https://cdn.imgchest.com/files/20e71d2e97b6.png" align="center" width="1000px" height="450">
