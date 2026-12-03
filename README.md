@@ -8,7 +8,7 @@
 <div align="left">
 <br>
  
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fontdiner+Swanky&size=21&duration=4000&pause=800&color=C04528&center=true&vCenter=true&width=435&lines=Take+this+man+to+your+bed-;-maybe+his+hands+will+help+you+forget.;Please+be+stronger+than+your+past%2C;The+future+may+still+give+you+a+chance..." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=IM+Fell+DW+Pica&size=28&duration=4001&pause=114&delay=4&color=FF9B61&background=FF328300&width=500&height=70&lines=%22+I+look+around-;-but+it's+you+I+can't+replace.;I+feel+so+cold%2C;and+I+long+for+you+enbrace...;I+keep+crying%2C+baby%2C+baby+pleaseee+!!+%22+" alt="Typing SVG" /></a>
 <br>
 
 <div align="left">
@@ -17,11 +17,11 @@
 
 
 
-| ${{\color{#df9864} 𝑷𝒕'𝒔}}$ ${{\color{#c04528} 𝑯𝒖𝒎𝒂𝒏. 𝑨𝒏𝒕 \space 𝑻𝒆𝒏𝒏𝒂 \space !!}}$ 
+| ${{\color{#FF9B61} 𝑷𝒕'𝒔}}$ ${{\color{#E64734FF} 𝑯𝒖𝒎𝒂𝒏. 𝑨𝒏𝒕 \space 𝑻𝒆𝒏𝒏𝒂 \space !!}}$ 
 |------------------------------|
 
 
-|  [☎](https://voxxi.atabook.org/)  <span>${\textsf{\color{#df9864}𝐚𝐭𝐚 }}$</span>⠀⠀[★](https://electricdeerr.straw.page/)  <span>${\textsf{\color{#df9864}𝐬𝐭𝐫𝐚𝐰}}$</span> ⠀[⮹](https://colormytree.me/2026/01M8S9YXCHG4JDQW8CWQNW2WQE)  <span>${\textsf{\color{#df9864}𝐭𝐫𝐞𝐞 }}$</span>⠀
+|  [☎](https://voxxi.atabook.org/)  <span>${\textsf{\color{#FF9B61}𝐚𝐭𝐚 }}$</span>⠀⠀[★](https://electricdeerr.straw.page/)  <span>${\textsf{\color{#FF9B61}𝐬𝐭𝐫𝐚𝐰}}$</span> ⠀[⮹](https://colormytree.me/2026/01M8S9YXCHG4JDQW8CWQNW2WQE)  <span>${\textsf{\color{#FF9B61}𝐭𝐫𝐞𝐞 }}$</span>⠀
 |------------------------------|
 
 
@@ -58,19 +58,19 @@
 
 <div align="center">
 <details>
-  <summary>$$\color{#c04528}\text{𝐲𝐨\ 𝐜𝐡𝐞𝐜𝐤\ 𝐝𝐢𝐬\ 𝐨𝐮𝐭\ !!}$$</summary>
+  <summary>$$\color{#E64734FF}\text{𝐡𝐚𝐢/ 𝐫𝐞𝐚𝐝/ 𝐭𝐡𝐢𝐬/ 𝐛𝐟𝐨𝐫𝐞/ 𝐢𝐧𝐭~~/ !!}$$</summary>
   <br>
   
   <div align="center">
   <table>
   <tr>
     <th>
-      $\color{df9864}\normalsize{\texttt{𝐈'𝐦 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐟𝐢𝐱𝐭𝐚𝐭𝐞𝐝 𝐨𝐧 𝐃𝐞𝐥𝐭𝐚𝐫𝐮𝐧𝐞 𝐚𝐭𝐦 (𝐦𝐨𝐬𝐭𝐥𝐲 𝐭𝐞𝐧𝐧𝐚), 𝐰/ 𝐬𝐨𝐦𝐞 𝐅𝐚𝐜𝐭𝐲𝐚𝐝𝐯𝐞𝐧𝐭𝐮𝐫𝐞𝐬 𝐚𝐧𝐝 𝟒𝐬𝐚𝐤𝐞𝐧 𝐜𝐨𝐧𝐭𝐞𝐧𝐭 𝐚𝐬 𝐰𝐞𝐥𝐥}}$ <br>
-      $\color{c04528}\normalsize{\texttt{𝐓𝐨𝐩 𝐒𝐡𝐢𝐩𝐬 : 𝐒𝐩𝐚𝐦𝐭𝐞𝐧𝐧𝐚 (𝐚𝐥𝐦𝐨𝐬𝐭 𝐞𝐯𝐞𝐫𝐲 𝐯𝐚𝐫𝐢𝐞𝐧𝐭), 𝐃𝐨𝐮𝐛𝐥𝐞𝐟𝐞𝐚𝐜𝐡𝐞𝐫, 𝐁𝐚𝐭𝐭𝐞𝐧𝐧𝐚, 𝐊𝐞𝐫𝐝𝐥𝐲, 𝐒𝐮𝐬𝐞𝐥𝐥𝐞}}$ <br>
-      $\color{df9864}\normalsize{\texttt{𝐢𝐟 𝐮𝐫 𝐢𝐧 𝐭𝐡𝐞 𝐝𝐞𝐥𝐭𝐚𝐫𝐮𝐧𝐞 𝐟𝐚𝐧𝐝𝐨𝐦 𝐨𝐫 𝐧𝐨𝐭, 𝐫𝐞𝐠𝐚𝐫𝐝𝐥𝐞𝐬𝐬 𝐈'𝐦 𝐚𝐥𝐰𝐚𝐲𝐬 𝐟𝐫𝐞𝐞 𝐭𝐨 𝐜𝐮𝐝𝐬 + 𝐡𝐮𝐠𝐬 !}}$ <br>
-     $\color{c04528}\normalsize{\texttt{𝐢𝐟 𝐮 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐤𝐫𝐞𝐬𝐬 (𝐝𝐞𝐬𝐬 𝐱 𝐤𝐫𝐢𝐬) 𝐨𝐫 𝐚𝐧𝐲 𝐰𝐞𝐢𝐫𝐝 𝐩𝐫𝐨𝐬𝐡𝐢𝐩 𝐟𝐫𝐨𝐦 𝟒𝐬𝐚𝐤𝐞𝐧/𝐃𝐑 𝐝𝐨𝐞 𝐭𝐡𝐞𝐧 𝐠𝐞𝐭 𝐨𝐮𝐭𝐭𝐚 𝐦𝐲 𝐬𝐢𝐠𝐡𝐭!! 𝐞𝐰 𝐞𝐰 𝐞𝐰...}}$ <br>
-     $\color{df9864}\normalsize{\texttt{𝐢𝐝𝐦 𝐢𝐟 𝐲𝐨𝐮 𝐣𝐨𝐤𝐞 𝐰𝐢𝐭𝐡 𝐦𝐞 𝐟𝐫𝐞𝐚𝐤𝐢𝐬𝐡𝐥𝐲 (𝐈 𝐝𝐨 𝐢𝐭 𝐭𝐨𝐨 𝐥𝐚𝐰𝐥) 𝐛𝐮𝐭 𝐰𝐡𝐞𝐧 𝐈 𝐝𝐨 𝐬𝐚𝐲 "/𝐒𝐑𝐒" 𝐦𝐮𝐥𝐭𝐢𝐩𝐥𝐞 𝐭𝐢𝐦𝐞𝐬, 𝐭𝐡𝐞𝐧 𝐝𝐨 𝐤𝐧𝐨𝐰 𝐈 𝐦𝐞𝐚𝐧 𝐢𝐭 !}}$ <br>
-          $\color{c04528}\normalsize{\texttt{𝐏𝐥𝐬 𝐥𝐢𝐬𝐭𝐞𝐧 𝐰𝐡𝐞𝐧 𝐈 𝐬𝐚𝐲 𝐢𝐭 𝐚 𝐥𝐨𝐭, 𝐢𝐭 𝐢𝐬 𝐚 𝐰𝐚𝐫𝐧𝐢𝐧𝐠 𝐭𝐡𝐚𝐭 𝐈 𝐖𝐈𝐋𝐋 𝐬𝐨𝐟𝐭 𝐛𝐥𝐨𝐜𝐤/𝐡𝐢𝐝𝐞 𝐢𝐟 𝐮 𝐝𝐨𝐧'𝐭 𝐥𝐢𝐬𝐭𝐞𝐧 ;-;}}$ <br>
+      $\color{FF9B61}\normalsize{\texttt{𝐈 𝐥𝐨𝐯𝐞 𝐃𝐞𝐥𝐭𝐚𝐫𝐮𝐧𝐞 (𝐬𝐩𝐞𝐜𝐢𝐟𝐢𝐜𝐚𝐥𝐥𝐲 𝐡𝐮𝐦𝐚𝐧 𝐬𝐩𝐚𝐦𝐭𝐞𝐧𝐧𝐚) 𝐰/ 𝟒𝐬𝐚𝐤𝐞𝐧 , 𝐌𝐇𝐀 𝐚𝐧𝐝 𝐌𝐂𝐘𝐓 𝐂𝐂 (𝐉𝐬𝐜𝐡𝐥𝐚𝐭𝐭, 𝐊𝐓𝐁, 𝐀𝐯𝐞𝐫𝐚𝐠𝐞𝐇𝐚𝐫𝐫𝐲)}}$ <br>
+      $\color{E64734FF}\normalsize{\texttt{𝐅𝐚𝐯 𝐂𝐡𝐚𝐫𝐚𝐜𝐭𝐞𝐫𝐬 : 𝐓𝐞𝐧𝐧𝐚/𝐒𝐩𝐚𝐦𝐭𝐨𝐧, 𝐒𝐡𝐞𝐝𝐥𝐞𝐭𝐬𝐤𝐲/𝐂𝐡𝐚𝐧𝐜𝐞, 𝐈𝐳𝐮𝐤𝐮/𝐊𝐢𝐫𝐢𝐬𝐡𝐢𝐦𝐚, 𝐂𝐨𝐧𝐭𝐞𝐧𝐭 𝐂𝐫𝐞𝐚𝐭𝐨𝐫𝐬 𝐚𝐛𝐨𝐯𝐞}}$ <br>
+      $\color{FF9B61}\normalsize{\texttt{𝐢𝐟 𝐮𝐫 𝐢𝐧 𝐭𝐡𝐞 𝐝𝐞𝐥𝐭𝐚𝐫𝐮𝐧𝐞 𝐟𝐚𝐧𝐝𝐨𝐦 𝐨𝐫 𝐧𝐨𝐭, 𝐫𝐞𝐠𝐚𝐫𝐝𝐥𝐞𝐬𝐬 𝐈'𝐦 𝐚𝐥𝐰𝐚𝐲𝐬 𝐟𝐫𝐞𝐞 𝐭𝐨 𝐜𝐮𝐝𝐬 + 𝐡𝐮𝐠𝐬 !}}$ <br>
+     $\color{E64734FF}\normalsize{\texttt{𝐈𝐝𝐫𝐜 𝐚𝐛𝐭 𝐝𝐫𝐚𝐦𝐚, 𝐮𝐧𝐥𝐞𝐬𝐬 𝐢𝐭𝐬 𝐕𝐄𝐑𝐘 𝐩𝐫𝐨𝐛𝐥𝐞𝐦𝐚𝐭𝐢𝐜 (𝐨𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐭𝐡𝐚𝐭, 𝐝𝐨𝐧'𝐭 𝐢𝐧𝐯𝐨𝐥𝐯𝐞 𝐦𝐞 𝐢𝐧 𝐢𝐭!!)}}$ <br>
+     $\color{FF9B61}\normalsize{\texttt{𝐢𝐝𝐦 𝐢𝐟 𝐲𝐨𝐮 𝐣𝐨𝐤𝐞 𝐰𝐢𝐭𝐡 𝐦𝐞 𝐟𝐫𝐞𝐚𝐤𝐢𝐬𝐡𝐥𝐲 (𝐈 𝐝𝐨 𝐢𝐭 𝐭𝐨𝐨 𝐥𝐚𝐰𝐥) 𝐛𝐮𝐭 𝐰𝐡𝐞𝐧 𝐈 𝐝𝐨 𝐬𝐚𝐲 "/𝐒𝐑𝐒" 𝐦𝐮𝐥𝐭𝐢𝐩𝐥𝐞 𝐭𝐢𝐦𝐞𝐬, 𝐭𝐡𝐞𝐧 𝐝𝐨 𝐤𝐧𝐨𝐰 𝐢𝐭'𝐬 𝐚 𝐰𝐚𝐫𝐧𝐢𝐧𝐠 𝐢'𝐥𝐥 𝐬𝐨𝐟𝐭 𝐛𝐥𝐨𝐜𝐤/𝐡𝐢𝐝𝐞 ;-;}}$ <br>
+          $\color{E64734FF}\normalsize{\texttt{𝐢𝐟 𝐰𝐞 𝐞𝐯𝐞𝐫 𝐟𝐞𝐥𝐥 𝐨𝐮𝐭 𝐨𝐟 𝐜𝐨𝐧𝐭𝐚𝐜𝐭, 𝐭𝐡𝐞𝐧 𝐢𝐝𝐦 𝐭𝐫𝐲𝐢𝐧𝐠 𝐭𝐨 𝐭𝐚𝐥𝐤 𝐚𝐠𝐚𝐢𝐧 ! 𝐮𝐧𝐥𝐞𝐬𝐬 𝐮 𝐰𝐞𝐫𝐞 𝐤𝐢𝐧𝐝𝐚 𝐛𝐚𝐝}}$ <br>
     </th>
   </tr>
   </table>
@@ -81,7 +81,7 @@
 <br>
 <div align="center">
  
-${{\color{#df9864} never \space redoing \space my \space links \space :/}}$ 
+${{\color{#FF9B61} never \space redoing \space my \space links \space :/}}$ 
 <br>
 
 <img src="https://cdn.imgchest.com/files/20e71d2e97b6.png" align="center" width="1000px" height="470">
