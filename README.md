@@ -1,7 +1,7 @@
 
 
     
-<img src="https://cdn.imgchest.com/files/02f3232d652a.png" align="center" width="1000px" height="450">
+<img src="https://cdn.imgchest.com/files/02f3232d652a.png" align="center" width="1000px" height="470">
 <br>
 
 
@@ -84,4 +84,4 @@
 ${{\color{#df9864} never \space redoing \space my \space links \space :/}}$ 
 <br>
 
-<img src="https://cdn.imgchest.com/files/20e71d2e97b6.png" align="center" width="1000px" height="450">
+<img src="https://cdn.imgchest.com/files/20e71d2e97b6.png" align="center" width="1000px" height="470">
