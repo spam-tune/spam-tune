@@ -8,7 +8,7 @@
 <div align="left">
 <br>
  
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=IM+Fell+DW+Pica&size=28&duration=4001&pause=114&delay=4&color=FF9B61&background=FF328300&width=500&height=70&lines=%22+I+look+around+but+it's+you+I+can't+replace.;I+feel+so+cold+and+I+long+for+you+enbrace...;I+keep+crying%2C+'+baby%2C+baby+pleaseee+'+!!+%22+" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=IM+Fell+DW+Pica&size=28&duration=4001&pause=114&delay=4&color=FF9B61&background=FF328300&width=500&height=70&lines=%22+I+look+around+but+it's+you+I+can't+replace.;I+feel+so+cold+and+I+long+for+you+embrace...;I+keep+crying%2C+'+baby%2C+baby+pleaseee+'+!!+%22+" alt="Typing SVG" /></a>
 <br>
 
 <div align="left">
